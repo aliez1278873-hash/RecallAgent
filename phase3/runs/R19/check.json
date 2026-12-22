@@ -1,0 +1,31 @@
+{
+  "script": {
+    "mutations": 44,
+    "raw_first": 44,
+    "success_first_unmodified": 44,
+    "write": 54,
+    "relations": 87,
+    "relation_match": 87,
+    "read": 87
+  },
+  "fault": {
+    "mutations": 0,
+    "raw_first_error": 44,
+    "failed_retry_unmodified": 42,
+    "write": 54,
+    "failed_first_unmodified": 2
+  },
+  "live": {
+    "mutations": 17,
+    "raw_first": 10,
+    "success_first_unmodified": 10,
+    "write": 26,
+    "relations": 36,
+    "relation_match": 36,
+    "read": 36,
+    "raw_first_error": 11,
+    "failed_retry_unmodified": 4,
+    "success_retry_normalized": 2,
+    "success_first_normalized": 5
+  }
+}

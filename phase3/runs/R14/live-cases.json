@@ -1,0 +1,328 @@
+{
+  "add0": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Kotlin"
+    ]
+  },
+  "add1": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": false,
+    "exact_retrieval": false,
+    "answers_ok": false,
+    "strict_pass": false,
+    "actual": [
+      "UNKNOWN"
+    ]
+  },
+  "add2": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "CockroachDB"
+    ]
+  },
+  "add3": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": false,
+    "exact_retrieval": false,
+    "answers_ok": false,
+    "strict_pass": false,
+    "actual": [
+      "UNKNOWN"
+    ]
+  },
+  "add4": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": false,
+    "exact_retrieval": false,
+    "answers_ok": false,
+    "strict_pass": false,
+    "actual": [
+      "UNKNOWN"
+    ]
+  },
+  "add5": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Dragonfly"
+    ]
+  },
+  "change0": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "NestJS"
+    ]
+  },
+  "change1": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "MariaDB"
+    ]
+  },
+  "change2": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Tornado"
+    ]
+  },
+  "change3": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Atom"
+    ]
+  },
+  "time0": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Rust"
+    ]
+  },
+  "time1": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Tokyo"
+    ]
+  },
+  "time2": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "SQLite | MySQL | Oracle | Db2"
+    ]
+  },
+  "time3": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Atom | Neovim"
+    ]
+  },
+  "time4": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Gin"
+    ]
+  },
+  "uncertain0": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Fastify"
+    ]
+  },
+  "uncertain2": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Fastify"
+    ]
+  },
+  "uncertain3": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Fastify"
+    ]
+  },
+  "uncertain4": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Fastify"
+    ]
+  },
+  "uncertain6": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Fastify"
+    ]
+  },
+  "delete1": {
+    "writes": 1,
+    "reads": 2,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "UNKNOWN",
+      "UNKNOWN"
+    ]
+  },
+  "isolate0": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "CockroachDB"
+    ]
+  },
+  "isolate1": {
+    "writes": 1,
+    "reads": 1,
+    "write_ok": false,
+    "exact_retrieval": false,
+    "answers_ok": false,
+    "strict_pass": false,
+    "actual": [
+      "UNKNOWN"
+    ]
+  },
+  "follow0": {
+    "writes": 0,
+    "reads": 4,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Kotlin",
+      "Legacy",
+      "UNKNOWN",
+      "CLARIFY"
+    ]
+  },
+  "follow1": {
+    "writes": 0,
+    "reads": 4,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": false,
+    "strict_pass": false,
+    "actual": [
+      "Sublime Text",
+      "UNKNOWN",
+      "UNKNOWN",
+      "CLARIFY"
+    ]
+  },
+  "multi0": {
+    "writes": 0,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Helix | Ninja"
+    ]
+  },
+  "multi1": {
+    "writes": 0,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "Solid | Chi"
+    ]
+  },
+  "none0": {
+    "writes": 0,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "UNKNOWN"
+    ]
+  },
+  "chain": {
+    "writes": 3,
+    "reads": 1,
+    "write_ok": true,
+    "exact_retrieval": true,
+    "answers_ok": true,
+    "strict_pass": true,
+    "actual": [
+      "LevelDB"
+    ]
+  }
+}

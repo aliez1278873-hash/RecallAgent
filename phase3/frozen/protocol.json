@@ -1,0 +1,18 @@
+{
+  "seeds": [
+    97,
+    631,
+    2027
+  ],
+  "targets": {
+    "5": 5,
+    "20": 20,
+    "50": 30,
+    "100": 36,
+    "500": 50
+  },
+  "selection": "first five plus seeded sample without replacement from remainder (seed 13+size). Three shuffled writes. First five also have an older version.",
+  "read": "match exact normalized user/project/entity/attribute/value. Compare in chronological order. Other independent targets unordered. No evidence UNKNOWN. Ambiguous CLARIFY.",
+  "write": "Require exact operation and resulting state, no mutation for HOLD or CLARIFY. No retries beyond two total model attempts.",
+  "live": "all live=true. No tuning after unsealing. Initial fixtures inserted by host. Agent handles all new turns."
+}
